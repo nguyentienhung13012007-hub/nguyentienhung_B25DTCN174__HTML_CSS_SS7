@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #222;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, #0b1f3a, #0b4ea2);
+    padding: 80px 60px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.hero-content {
+    max-width: 520px;
+    color: white;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    line-height: 1.6;
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+/* BUTTONS */
+.buttons {
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.btn.primary {
+    background: #1e90ff;
+    color: white;
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 1px solid #1e90ff;
+    color: #1e90ff;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    gap: 15px;
+}
+
+.stat-box {
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 12px;
+    width: 140px;
+}
+
+.stat-box strong {
+    font-size: 20px;
+    display: block;
+}
+
+.stat-box span {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+/* SERVICES */
+.services {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.services .sub {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* SERVICE CARD */
+.service-card {
+    width: 700px;
+    margin: auto;
+    background: white;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.service-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.service-header h3 {
+    font-size: 20px;
+}
+
+.hot {
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    border: 1px solid #1e90ff;
+    color: #1e90ff;
+}
+
+.desc {
+    margin: 15px 0;
+    color: #555;
+}
+
+.service-card ul {
+    margin-left: 18px;
+    margin-bottom: 15px;
+}
+
+.service-card li {
+    margin-bottom: 6px;
+    color: #444;
+}
+
+.price-link {
+    color: #1e90ff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 30px;
+    color: #666;
+}
