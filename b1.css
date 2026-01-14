@@ -1,0 +1,11 @@
+.banner{
+    color:black;
+    display: block;
+    text-align: center;
+    padding-left: 0px;
+ border: 2px solid black;}
+.banner h1{
+    display: block;
+    background-color: #1eff29;
+    padding: 140px;
+}
